@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Alex Martinez | Portfolio</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>Alex Martinez</h1>
+    <p>Data Analyst | Researcher | Professional</p>
+</header>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<main>
+
+<section id="about">
+    <h2>About Me</h2>
+
+    <p>
+        Welcome to my professional portfolio.
+        I am passionate about technology,
+        research and solving complex problems.
+    </p>
+</section>
+
+<section id="skills">
+    <h2>Skills</h2>
+
+    <ul>
+        <li>Data Analysis</li>
+        <li>Python</li>
+        <li>Project Management</li>
+        <li>Research</li>
+    </ul>
+</section>
+
+<section id="projects">
+    <h2>Projects</h2>
+
+    <article>
+        <h3>Project One</h3>
+        <p>Description of my first project.</p>
+    </article>
+
+    <article>
+        <h3>Project Two</h3>
+        <p>Description of my second project.</p>
+    </article>
+</section>
+
+<section id="contact">
+    <h2>Contact</h2>
+
+    <p>Email: alex@example.com</p>
+
+    <p>
+        <a href="https://github.com/">
+            My GitHub Profile
+        </a>
+    </p>
+</section>
+
+</main>
+
+<footer>
+    <p>© 2026 Alex Martinez</p>
+</footer>
+
+</body>
+</html>
