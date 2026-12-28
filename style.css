@@ -656,17 +656,64 @@ footer {
    EDUCATION SECTION
 ========================= */
 
-#education .card {
-    margin-bottom: 25px;
+/* Single education box */
+
+#education .education-card {
+    background: #ffffff;
+    padding: 35px 40px;
+    border-left: 4px solid var(--gold);
+    border-radius: 8px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.07);
 }
 
-#education .card:last-child {
+/* Education list */
+
+#education .education-list {
+    list-style-type: disc;
+    padding-left: 30px;
+    margin: 0;
+}
+
+/* Individual qualifications */
+
+#education .education-list li {
+    font-size: 17px;
+    line-height: 1.8;
+    color: var(--navy);
+    margin-bottom: 18px;
+    padding-left: 8px;
+}
+
+/* Gold bullet points */
+
+#education .education-list li::marker {
+    color: var(--gold);
+    font-size: 20px;
+}
+
+/* Remove extra spacing after last item */
+
+#education .education-list li:last-child {
     margin-bottom: 0;
 }
 
-#education .card h3 {
-    color: var(--navy);
-    margin-bottom: 8px;
+/* Mobile responsiveness */
+
+@media (max-width: 600px) {
+
+    #education .education-card {
+        padding: 25px 20px;
+    }
+
+    #education .education-list {
+        padding-left: 22px;
+    }
+
+    #education .education-list li {
+        font-size: 15px;
+        margin-bottom: 15px;
+    }
+
 }
 
 #education .card-subtitle {
