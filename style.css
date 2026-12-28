@@ -651,3 +651,25 @@ footer {
         font-size: 12px;
     }
 }
+
+/* =========================
+   EDUCATION SECTION
+========================= */
+
+#education .card {
+    margin-bottom: 25px;
+}
+
+#education .card:last-child {
+    margin-bottom: 0;
+}
+
+#education .card h3 {
+    color: var(--navy);
+    margin-bottom: 8px;
+}
+
+#education .card-subtitle {
+    color: #6b7280;
+    font-size: 15px;
+}
