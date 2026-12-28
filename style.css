@@ -491,3 +491,29 @@ footer {
         grid-template-columns: 1fr;
     }
 }
+
+/* Spacing between professional experience cards */
+
+#experience .card {
+    margin-bottom: 30px;
+}
+
+#experience .card:last-child {
+    margin-bottom: 0;
+}
+
+/* Improve responsibility lists */
+
+#experience .card ul {
+    padding-left: 25px;
+    margin-top: 15px;
+}
+
+#experience .card li {
+    margin-bottom: 10px;
+    line-height: 1.7;
+}
+
+#experience .card li::marker {
+    color: var(--gold);
+}
