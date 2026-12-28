@@ -720,3 +720,107 @@ footer {
     color: #6b7280;
     font-size: 15px;
 }
+
+/* =========================
+   PROJECT CARDS WITH IMAGES
+========================= */
+
+/* Project card */
+
+#projects .project-card {
+    padding: 0;
+    overflow: hidden;
+    border-radius: 10px;
+    border-left: none;
+    border-top: 4px solid var(--gold);
+
+    display: flex;
+    flex-direction: column;
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+/* Hover effect */
+
+#projects .project-card:hover {
+    transform: translateY(-5px);
+
+    box-shadow:
+        0 10px 25px rgba(16, 42, 67, 0.15);
+}
+
+/* Project image */
+
+#projects .project-image {
+    display: block;
+    width: 100%;
+    height: 220px;
+
+    object-fit: cover;
+
+    border-bottom: 3px solid var(--gold);
+}
+
+/* Content below image */
+
+#projects .project-card-content {
+    padding: 25px;
+
+    display: flex;
+    flex-direction: column;
+
+    flex-grow: 1;
+}
+
+/* Project title */
+
+#projects .project-card h3 {
+    color: var(--navy);
+    font-size: 21px;
+    margin: 0 0 15px;
+}
+
+/* Description */
+
+#projects .project-card p {
+    color: #475569;
+    font-size: 15px;
+    line-height: 1.7;
+    margin-bottom: 20px;
+}
+
+/* View Project link */
+
+#projects .project-link {
+    margin-top: auto;
+
+    color: var(--blue);
+    font-weight: bold;
+    font-size: 15px;
+}
+
+/* Link hover */
+
+#projects .project-link:hover {
+    color: #9a7414;
+}
+
+/* Mobile responsiveness */
+
+@media (max-width: 600px) {
+
+    #projects .project-image {
+        height: 180px;
+    }
+
+    #projects .project-card-content {
+        padding: 20px;
+    }
+
+    #projects .project-card h3 {
+        font-size: 19px;
+    }
+
+}
