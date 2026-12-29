@@ -862,3 +862,104 @@ footer {
     }
 
 }
+
+/* =========================
+   CONTACT SECTION
+========================= */
+
+/* Two-column layout */
+
+#contact .contact-container {
+    display: grid;
+    grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+    gap: 35px;
+    align-items: center;
+    margin-top: 30px;
+}
+
+/* Image container */
+
+#contact .contact-image-container {
+    width: 100%;
+}
+
+/* Contact image */
+
+#contact .contact-image {
+    display: block;
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 10px;
+    border: 4px solid var(--gold);
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.10);
+}
+
+/* Contact information */
+
+#contact .contact-information {
+    padding: 15px 0;
+    min-width: 0;
+}
+
+#contact .contact-information h3 {
+    color: var(--navy);
+    font-size: 28px;
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+
+#contact .contact-information p {
+    color: var(--text);
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+/* Contact details */
+
+#contact .contact-details {
+    margin-top: 25px;
+}
+
+#contact .contact-details p {
+    margin-bottom: 15px;
+    overflow-wrap: anywhere;
+}
+
+/* Contact links */
+
+#contact .contact-details a {
+    color: var(--blue);
+    font-weight: 600;
+    text-decoration: none;
+}
+
+#contact .contact-details a:hover {
+    color: #9a7414;
+    text-decoration: underline;
+}
+
+/* =========================
+   MOBILE RESPONSIVENESS
+========================= */
+
+@media (max-width: 850px) {
+
+    #contact .contact-container {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    #contact .contact-image {
+        height: 280px;
+    }
+
+    #contact .contact-information {
+        padding: 0;
+    }
+
+    #contact .contact-information h3 {
+        font-size: 24px;
+    }
+
+}
