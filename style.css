@@ -756,7 +756,7 @@ footer {
 #projects .project-image {
     width: 100%;
     height: 220px;
-    object-fit: contain;
+    object-fit: cover;
     background: #f4f7fb;
 }
 
