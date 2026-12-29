@@ -538,120 +538,6 @@ footer {
     z-index: 1;
 }
 
-/* Experience cards */
-
-.timeline-content {
-    background: var(--white);
-    padding: 30px;
-    border-radius: 8px;
-    border-left: 4px solid var(--gold);
-    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
-    transition: transform 0.3s ease,
-                box-shadow 0.3s ease;
-}
-
-.timeline-content:hover {
-    transform: translateY(-4px);
-    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
-}
-
-/* Job title */
-
-.timeline-content h3 {
-    color: var(--navy);
-    font-size: 23px;
-    margin: 0 0 5px;
-}
-
-/* Organisation */
-
-.timeline-content h4 {
-    color: #9a7414;
-    font-size: 18px;
-    font-weight: 600;
-    margin: 0 0 10px;
-}
-
-/* Employment dates */
-
-.timeline-date {
-    display: inline-block;
-    background: var(--navy);
-    color: var(--white);
-    padding: 6px 14px;
-    border-radius: 20px;
-    font-size: 14px;
-    font-weight: 500;
-    margin: 10px 0 20px;
-}
-
-/* Description */
-
-.timeline-content p {
-    line-height: 1.8;
-    margin-bottom: 15px;
-}
-
-/* Responsibilities */
-
-.timeline-content ul {
-    padding-left: 22px;
-    margin-top: 15px;
-}
-
-.timeline-content li {
-    margin-bottom: 10px;
-    line-height: 1.7;
-    padding-left: 5px;
-}
-
-.timeline-content li::marker {
-    color: var(--gold);
-}
-
-/* Nested lists */
-
-.timeline-content ul ul {
-    margin-top: 10px;
-    padding-left: 20px;
-}
-
-/* Mobile */
-
-@media (max-width: 768px) {
-
-    .timeline {
-        padding-left: 35px;
-        margin-top: 25px;
-    }
-
-    .timeline::before {
-        left: 10px;
-    }
-
-    .timeline-item::before {
-        left: -34px;
-        width: 15px;
-        height: 15px;
-    }
-
-    .timeline-content {
-        padding: 20px;
-    }
-
-    .timeline-content h3 {
-        font-size: 20px;
-    }
-
-    .timeline-content h4 {
-        font-size: 16px;
-    }
-
-    .timeline-date {
-        font-size: 12px;
-    }
-}
-
 /* =========================
    EDUCATION SECTION
 ========================= */
@@ -818,6 +704,141 @@ footer {
 
     #projects .project-card h3 {
         font-size: 19px;
+    }
+
+}
+/* =========================
+   PROFESSIONAL EXPERIENCE
+========================= */
+
+/* Single experience box */
+
+#experience .experience-card {
+    background: #ffffff;
+    padding: 35px 40px;
+    border-left: 4px solid var(--gold);
+    border-radius: 8px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.07);
+}
+
+/* Experience list */
+
+#experience .experience-list {
+    list-style-type: disc;
+    padding-left: 25px;
+    margin: 0;
+}
+
+/* Individual positions */
+
+#experience .experience-list > li {
+    font-size: 16px;
+    line-height: 1.8;
+    color: var(--text);
+    margin-bottom: 25px;
+    padding-left: 8px;
+}
+
+/* Gold bullet points */
+
+#experience .experience-list > li::marker {
+    color: var(--gold);
+    font-size: 20px;
+}
+
+/* Job titles */
+
+#experience .experience-list strong {
+    color: var(--navy);
+    font-weight: 700;
+}
+
+/* Employment dates */
+
+#experience .experience-list em {
+    color: #64748b;
+    font-size: 15px;
+}
+
+/* Remove spacing after last position */
+
+#experience .experience-list > li:last-child {
+    margin-bottom: 0;
+}
+
+
+/* =========================
+   FEATURED POSITION: WOOD
+========================= */
+
+#experience .featured-experience {
+    background: #fff9e6;
+    border-left: 5px solid var(--gold);
+    border-radius: 6px;
+    padding: 22px 25px !important;
+    margin-bottom: 35px !important;
+    list-style-position: inside;
+}
+
+/* Featured job title */
+
+#experience .featured-experience strong {
+    display: block;
+    color: var(--navy);
+    font-size: 21px;
+    margin-bottom: 8px;
+}
+
+/* Featured employment dates */
+
+#experience .featured-experience .experience-date {
+    display: inline-block;
+    background: var(--navy);
+    color: #ffffff;
+    font-size: 13px;
+    padding: 6px 14px;
+    border-radius: 20px;
+    margin-bottom: 12px;
+}
+
+/* Featured description */
+
+#experience .featured-experience p {
+    margin: 0;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+
+/* =========================
+   MOBILE RESPONSIVENESS
+========================= */
+
+@media (max-width: 600px) {
+
+    #experience .experience-card {
+        padding: 25px 20px;
+    }
+
+    #experience .experience-list {
+        padding-left: 20px;
+    }
+
+    #experience .experience-list > li {
+        font-size: 14px;
+        margin-bottom: 22px;
+    }
+
+    #experience .featured-experience {
+        padding: 18px !important;
+    }
+
+    #experience .featured-experience strong {
+        font-size: 18px;
+    }
+
+    #experience .featured-experience p {
+        font-size: 14px;
     }
 
 }
