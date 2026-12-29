@@ -711,7 +711,7 @@ footer {
    PROFESSIONAL EXPERIENCE
 ========================= */
 
-/* Single experience box */
+/* Single white container */
 
 #experience .experience-card {
     background: #ffffff;
@@ -720,6 +720,55 @@ footer {
     border-radius: 8px;
     box-shadow: 0 5px 20px rgba(0, 0, 0, 0.07);
 }
+
+
+/* =========================
+   FEATURED POSITION: WOOD
+========================= */
+
+#experience .featured-experience {
+    background: #fff9e6;
+    border-left: 5px solid var(--gold);
+    border-radius: 6px;
+    padding: 25px 30px;
+    margin-bottom: 35px;
+}
+
+/* Featured job title */
+
+#experience .featured-experience strong {
+    display: block;
+    color: var(--navy);
+    font-size: 21px;
+    margin-bottom: 12px;
+}
+
+/* Featured dates */
+
+#experience .featured-experience .experience-date {
+    display: inline-block;
+    background: var(--navy);
+    color: #ffffff;
+    font-size: 13px;
+    padding: 6px 14px;
+    border-radius: 20px;
+    margin-bottom: 15px;
+}
+
+/* Featured description */
+
+#experience .featured-experience p {
+    display: block;
+    margin: 0;
+    font-size: 16px;
+    line-height: 1.8;
+    color: var(--text);
+}
+
+
+/* =========================
+   OTHER EXPERIENCE POSITIONS
+========================= */
 
 /* Experience list */
 
@@ -735,7 +784,7 @@ footer {
     font-size: 16px;
     line-height: 1.8;
     color: var(--text);
-    margin-bottom: 25px;
+    margin-bottom: 30px;
     padding-left: 8px;
 }
 
@@ -760,53 +809,20 @@ footer {
     font-size: 15px;
 }
 
-/* Remove spacing after last position */
+/* Job descriptions start on a new line */
+
+#experience .experience-list li p {
+    display: block;
+    margin-top: 10px;
+    margin-bottom: 0;
+    line-height: 1.8;
+    color: var(--text);
+}
+
+/* Remove extra spacing after last position */
 
 #experience .experience-list > li:last-child {
     margin-bottom: 0;
-}
-
-
-/* =========================
-   FEATURED POSITION: WOOD
-========================= */
-
-#experience .featured-experience {
-    background: #fff9e6;
-    border-left: 5px solid var(--gold);
-    border-radius: 6px;
-    padding: 22px 25px !important;
-    margin-bottom: 35px !important;
-    list-style-position: inside;
-}
-
-/* Featured job title */
-
-#experience .featured-experience strong {
-    display: block;
-    color: var(--navy);
-    font-size: 21px;
-    margin-bottom: 8px;
-}
-
-/* Featured employment dates */
-
-#experience .featured-experience .experience-date {
-    display: inline-block;
-    background: var(--navy);
-    color: #ffffff;
-    font-size: 13px;
-    padding: 6px 14px;
-    border-radius: 20px;
-    margin-bottom: 12px;
-}
-
-/* Featured description */
-
-#experience .featured-experience p {
-    margin: 0;
-    font-size: 16px;
-    line-height: 1.8;
 }
 
 
@@ -820,17 +836,8 @@ footer {
         padding: 25px 20px;
     }
 
-    #experience .experience-list {
-        padding-left: 20px;
-    }
-
-    #experience .experience-list > li {
-        font-size: 14px;
-        margin-bottom: 22px;
-    }
-
     #experience .featured-experience {
-        padding: 18px !important;
+        padding: 20px;
     }
 
     #experience .featured-experience strong {
@@ -839,6 +846,19 @@ footer {
 
     #experience .featured-experience p {
         font-size: 14px;
+    }
+
+    #experience .experience-list {
+        padding-left: 20px;
+    }
+
+    #experience .experience-list > li {
+        font-size: 14px;
+        margin-bottom: 25px;
+    }
+
+    #experience .experience-list em {
+        font-size: 13px;
     }
 
 }
